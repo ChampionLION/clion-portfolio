@@ -88,10 +88,14 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       {
         property: "og:description",
         content:
-          "Modular AI systems, agentic architectures, creative CAD, and content pipelines.",
+          "Portfolio of Afolayan Champion Olaitan: AI systems architect building modular, human-centric intelligence for everyday life.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: "Afolayan Champion Olaitan — AI Systems Architect" },
+      { name: "twitter:description", content: "Portfolio of Afolayan Champion Olaitan: AI systems architect building modular, human-centric intelligence for everyday life." },
+      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/c05a8580-30e1-4f2f-b156-72c8f0ead0b4/id-preview-2b3eb776--93251559-0b57-43c8-9cf7-c21508f46b39.lovable.app-1784728301785.png" },
+      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/c05a8580-30e1-4f2f-b156-72c8f0ead0b4/id-preview-2b3eb776--93251559-0b57-43c8-9cf7-c21508f46b39.lovable.app-1784728301785.png" },
     ],
     links: [
       {
