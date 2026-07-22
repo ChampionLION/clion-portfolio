@@ -1,4 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
+import type { ReactNode } from "react";
 
 export const Route = createFileRoute("/")({
   component: Index,
@@ -204,7 +205,7 @@ function Index() {
                 <h3 className="mb-3 font-display text-3xl leading-tight">{p.title}</h3>
                 <p className="mb-6 flex-1 text-sm leading-relaxed text-muted-foreground">{p.body}</p>
                 <div className="flex flex-wrap gap-2 border-t border-border/60 pt-4 font-mono text-[11px] text-muted-foreground">
-                  {p.stack.map((s) => <span key={s}>{s}</span>).reduce<React.ReactNode[]>((acc, el, i) => {
+                  {p.stack.map((s) => <span key={s}>{s}</span>).reduce<ReactNode[]>((acc, el, i) => {
                     if (i > 0) acc.push(<span key={`d${i}`} className="text-border">/</span>);
                     acc.push(el);
                     return acc;
